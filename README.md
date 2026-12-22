@@ -1,93 +1,43 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Muhammad%20Zabiullah&fontSize=52&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=%E2%9A%A1%20Data%20Scientist%20%C2%B7%20AI%20Developer%20%C2%B7%20Builder%20of%20the%20Future%20%E2%9A%A1&descSize=16&descAlignY=60&descAlign=50&stroke=6E40C9&strokeWidth=2" />
-</div>
+<a href="https://linkedin.com/in/mzb000">
+  <img src="./assets/profile.svg" width="100%" alt="Muhammad Zabiullah, Data Scientist and AI Developer based in Pakistan. Open to work.">
+</a>
+
+I build machine learning models and the software around them: the API, the interface and the database. I also develop and customize Odoo modules for businesses that run on ERP.
+
+[Email](mailto:mzabiullah197@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/mzb000) &nbsp;·&nbsp; [All repositories](https://github.com/mzb000?tab=repositories)
+
+## Featured projects
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [**NexusCore Enterprise**](https://github.com/mzb000/nexuscore-enterprise) | Commerce and analytics platform in one monorepo, with separate services for orders, payments, catalog and identity | TypeScript, Python, Go, Java, Rust |
+| [**LLM Data Extractor**](https://github.com/mzb000/LLM_Data_Extractor) | Classifies financial PDFs and Excel files, then extracts their tables as structured JSON using a local LLM | Python, FastAPI, Ollama |
+| [**Age & Gender Detection**](https://github.com/mzb000/Age-Gender-Detection) | Detects and tracks several faces at once and estimates age range and gender, from images or a webcam | Python, OpenCV, Flask |
+
+## Tech stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-0d1f17?style=flat-square&logo=python&logoColor=3ddc84) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1f17?style=flat-square&logo=typescript&logoColor=3ddc84) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1f17?style=flat-square&logo=javascript&logoColor=3ddc84) ![SQL](https://img.shields.io/badge/SQL-0d1f17?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-0d1f17?style=flat-square&logo=html5&logoColor=3ddc84) ![CSS](https://img.shields.io/badge/CSS-0d1f17?style=flat-square&logo=css&logoColor=3ddc84) |
+| **Data and charts** | ![NumPy](https://img.shields.io/badge/NumPy-0d1f17?style=flat-square&logo=numpy&logoColor=3ddc84) ![Pandas](https://img.shields.io/badge/Pandas-0d1f17?style=flat-square&logo=pandas&logoColor=3ddc84) ![Matplotlib](https://img.shields.io/badge/Matplotlib-0d1f17?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-0d1f17?style=flat-square) ![Plotly](https://img.shields.io/badge/Plotly-0d1f17?style=flat-square&logo=plotly&logoColor=3ddc84) ![Jupyter](https://img.shields.io/badge/Jupyter-0d1f17?style=flat-square&logo=jupyter&logoColor=3ddc84) ![Streamlit](https://img.shields.io/badge/Streamlit-0d1f17?style=flat-square&logo=streamlit&logoColor=3ddc84) |
+| **Machine learning** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0d1f17?style=flat-square&logo=scikitlearn&logoColor=3ddc84) ![OpenCV](https://img.shields.io/badge/OpenCV-0d1f17?style=flat-square&logo=opencv&logoColor=3ddc84) |
+| **Web and ERP** | ![FastAPI](https://img.shields.io/badge/FastAPI-0d1f17?style=flat-square&logo=fastapi&logoColor=3ddc84) ![Next.js](https://img.shields.io/badge/Next.js-0d1f17?style=flat-square&logo=nextdotjs&logoColor=3ddc84) ![React](https://img.shields.io/badge/React-0d1f17?style=flat-square&logo=react&logoColor=3ddc84) ![Odoo](https://img.shields.io/badge/Odoo-0d1f17?style=flat-square&logo=odoo&logoColor=3ddc84) |
+| **Tools** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1f17?style=flat-square&logo=postgresql&logoColor=3ddc84) ![Docker](https://img.shields.io/badge/Docker-0d1f17?style=flat-square&logo=docker&logoColor=3ddc84) ![Git](https://img.shields.io/badge/Git-0d1f17?style=flat-square&logo=git&logoColor=3ddc84) |
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mzb000&show_icons=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=3ddc84&icon_color=3ddc84&text_color=e6edf3">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=mzb000&show_icons=true&hide_rank=true&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=1f2328" alt="GitHub stats for mzb000">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mzb000&hide_border=true&background=0d1117&ring=3ddc84&fire=3ddc84&currStreakLabel=3ddc84&currStreakNum=e6edf3&sideNums=e6edf3&sideLabels=e6edf3&dates=8b949e&stroke=30363d">
+    <img height="180" src="https://streak-stats.demolab.com/?user=mzb000&hide_border=true&background=ffffff&ring=1a7f37&fire=1a7f37&currStreakLabel=1a7f37&currStreakNum=1f2328&sideNums=1f2328&sideLabels=1f2328&dates=59636e&stroke=d0d7de" alt="GitHub contribution streak for mzb000">
+  </picture>
+</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mzb000/mzb000/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/mzb000/mzb000/output/github-contribution-grid-snake.svg" width="100%" alt="Snake animation moving through the mzb000 contribution graph">
 </picture>
-
-<div align="center">
-  <a href="https://github.com/mzb000">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=6E40C9&center=true&vCenter=true&multiline=false&random=false&width=700&height=50&lines=%E2%9A%A1+Data+Scientist+%7C+AI+Developer+%7C+Full-Stack;%E2%9A%A1+Python+%C2%B7+ML+%C2%B7+FastAPI+%C2%B7+Next.js+%C2%B7+Odoo;%E2%9A%A1+Building+Intelligent+Systems..." />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=mzb000&color=6E40C9&style=flat-square&label=Profile+Views" />
-  &nbsp;
-  <img src="https://img.shields.io/github/stars/mzb000?label=%E2%98%85+Total+Stars&style=flat-square&color=f1c40f" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Pakistan-Open_to_Work-00c853?style=flat-square" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Data%20Science-6E40C9?style=flat-square&logo=openai&logoColor=white" />
-
-  <br/><br/>
-
-  <a href="mailto:mzabiullah197@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/mzb000"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/mzb000"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Passionate **Data Scientist**, **AI Developer**, and **Full-Stack Software Engineer** dedicated to building intelligent, scalable, and data-driven solutions. Experienced in developing machine learning models, modern web applications, and enterprise ERP customizations.
-
-- 🔭 **Focus**: Machine Learning, Deep Learning, Generative AI & Natural Language Processing.
-- 🛠️ **Full-Stack Development**: Python, ML, FastAPI, Next.js, React & PostgreSQL.
-- 💼 **Enterprise Systems**: Odoo Customization & Module Development.
-- 🎯 **Goal**: Transforming complex data into actionable insights and high-impact applications.
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack | Repository |
-| :--- | :--- | :--- | :---: |
-| **NexusCore Enterprise** | Comprehensive enterprise resource planning & integration suite built for scalable business operations. | Python, Odoo, PostgreSQL | [View Code](https://github.com/mzb000/nexuscore-enterprise) |
-| **LLM Data Extractor** | Intelligent automated data extraction and parsing tool leveraging Large Language Models. | Python, LLM, FastAPI | [View Code](https://github.com/mzb000/LLM_Data_Extractor) |
-| **Age & Gender Detection** | Computer vision application for real-time age estimation and gender classification. | OpenCV, Python, ML | [View Code](https://github.com/mzb000/Age-Gender-Detection) |
-
----
-
-## 🛠️ Tech Universe
-
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🤖 AI · ML · Data Science
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### ⚡ Frameworks & Tools
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mzb000&show_icons=true&theme=radial&hide_border=true" alt="mzb000's GitHub Stats" />
-&nbsp;
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mzb000&theme=radial&hide_border=true" alt="mzb000's GitHub Streak" />
-
-</div>
